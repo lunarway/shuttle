@@ -114,7 +114,7 @@ func getStatus(dir string) Status {
 			x = string(parts[1][0])
 			y = string(parts[1][1])
 			sub = parts[2]
-			path = parts[11]
+			path = parts[10]
 		default:
 			panic(fmt.Sprintf("Unknown git porcelain type '%s' in '%s'", string(line[0]), line))
 		}
